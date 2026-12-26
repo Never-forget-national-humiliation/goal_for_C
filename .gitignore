@@ -1,0 +1,10 @@
+# This repository publishes documentation and snapshot digests only.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/*.md
+!/records/
+!/records/*.json
+!/tools/
+!/tools/check_snapshots.py

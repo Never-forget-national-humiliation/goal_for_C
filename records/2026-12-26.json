@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "algorithm": "SHA-256",
+  "snapshots": [
+    {
+      "id": "R1",
+      "archive": "SEED_research_20261226.zip",
+      "entries": 20,
+      "sha256": "e4861a624baacd0d6d3892782dc7558b0407d1163f6145d4adaf28956c7f2d74",
+      "evidence": {
+        "literature.md": "bd551b7b99ae488f52992db709fc2ee4ea24238a44b3a432b6ac312418df91fa",
+        "plan.md": "f16c61f3697d2db52f1e71b471505a5e2106814a9efbd1975038c2db06c773d8",
+        "pilot_results/duration_audit.csv": "9bc1dadc9fe4109578e5a298e7c6eadb949a615beed1c973d8a70dd8e727cb9a",
+        "pilot_results/prefix_summary.csv": "c80a73e9893250c9cc59635978727c03375d07ac1ebae59474378cc9a596c675"
+      }
+    },
+    {
+      "id": "R2",
+      "archive": "SEED_checkpoint_20261226_1550.zip",
+      "entries": 29,
+      "sha256": "cfb5824a1fa4838afe98d5e8255b90d8c4e7140ff2fcc302ca4a91cb44d0cd37",
+      "evidence": {
+        "development/protocol_A.md": "5ac3615942f6cb3ab5043ac8b552787bc13427e652f6e68b00a7cc4db51c1cee",
+        "development/agreement_primary.csv": "af05ba31f8b02e71bd5ff2db6ff3db5c283d1dd2af153de90060c6c32c8e164e",
+        "development/agreement_sensitivity.csv": "ce8110d77210e336894b5638087452e592f0a9c66a37b9d27810c38d454682e4"
+      }
+    },
+    {
+      "id": "R3",
+      "archive": "SEED_H1_20261226_192106.zip",
+      "entries": 88,
+      "sha256": "7b278647d3e897af0cfa297faf1bbfa21dfcea5d88af7211408a5b1f6d88b295",
+      "evidence": {
+        "PROGRESS.md": "87607dbba79a00558679b9297bc3237992a833a7447672b530e508ea444a254d",
+        "development/protocol_G.md": "b2e6c7248b2da6a29fb68bfb0e20afd1ead8c1a62a6b30e2de9eaf1d24e014c2",
+        "development/G_checks.md": "d5eaa88c561f6c3f1012dc7ca70091aab0b20a3a85b6e5aca667cbf013af4fd5",
+        "holdout/protocol.md": "796a97c378b5fab6e9de4d4c4eb338412e92d9075a45d167531e8252fabeb8d9",
+        "holdout/locked.json": "2af0df1ae7ec6d0429582daa3f653c0288aee02e88a77b7683d1f171c1799f99",
+        "holdout/H1_comparisons.csv": "4ae8cdf0d2d8431906b26ea75e66a2ad779425745f281ddad057d6766cbd7b9e",
+        "holdout/H1_summary.csv": "6479bd864cd1cce77b13321af04e406f4ec3bc15e1a583fe3e3cba9f4342cf5c"
+      }
+    },
+    {
+      "id": "R4",
+      "archive": "SEED_JM_20261226_2236.zip",
+      "entries": 117,
+      "sha256": "1ca96daa1e309149e73b8d1577f1df597888c680cb2c1dd9c0075d784388406c",
+      "evidence": {
+        "TOPICS.md": "0990bf000dd7869c1c8070ea1f355ef762b623055a2ad2466a259316a5da61f2",
+        "development/J_protocol.md": "62ba7d50ab0d8bcc54bf76b7b4dbd99b9bcd797776f68bb8b84c42538a01d691",
+        "development/J_summary.csv": "c7a1c29201a0542889e0333abfe51ea2a566365cd49499c42e87a21380a55156",
+        "development/K_protocol.md": "98f89857de045abf9ce275b22035cda6d5d1d7628cc459f3d30429ba9bc2054f",
+        "development/K_summary.csv": "3514d3f92fb5e4ed118b22913ece7d7f8516d75061dd5d959ab0a1d2e111cf84",
+        "development/L_summary.csv": "b9320200dba4f24a4d38f1a8b291024398653ba4f3b2c682e9aa76ee13b74e38",
+        "development/M_starts.csv": "d1484c1c92e59f68f0b9c52d1b4bc4ae82af77cf514c54c6c019474b193aa67c"
+      }
+    },
+    {
+      "id": "R5",
+      "archive": "SEED_N_20261226_225753.zip",
+      "entries": 147,
+      "sha256": "cac36a813a781d5de4946c894c702e69f4f52e28c5cc536f1de547ff9e55b554",
+      "evidence": {
+        "EXPERIMENT_N.md": "14eccc3572c29a1de7f74cc324e1b873ed13a22afd406998aa4fbb8cf16b1924",
+        "development/N_protocol.md": "b8721e108302224ff3fecc63de1c2e053e66cb635691d0559e4a1442decbf053",
+        "development/N3_protocol.md": "fe45b181a36800e751d19ed0832cf74105591675d3ce14655b71a83cffc48eb3",
+        "development/N1_summary.csv": "fcfc06e3b07923c5d0d16b64830699a659197c104a8e2fbbde154692d7a144a3",
+        "development/N2_summary.csv": "1f4d033222732bb848d790c77970990a1fee5e7ca7648ad189ac0e79ac6d781c",
+        "development/N3_summary.csv": "16231feabcc356d1857265576eabc494abed453dfa7c8c1a38ea9173ee844a6f",
+        "development/N_coverage.csv": "19d013040ff6330c4adaff7d6946b1c04cd8770c24250cea4c9717c0f0a87d12"
+      }
+    }
+  ]
+}
